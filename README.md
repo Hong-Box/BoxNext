@@ -46,7 +46,7 @@ BoxNext 是面向 Windows 的本地资料工作台。把文件或文件夹拖进
 
 ## 下载与启动
 
-[下载最新版](https://github.com/3111919148-netizen/BoxNext/releases/tag/v3.2.104)
+[下载最新版](https://github.com/Hong-Box/BoxNext/releases/tag/v3.2.104)
 
 | 版本 | 文件 | 推荐用途 |
 | --- | --- | --- |
