@@ -1,0 +1,4 @@
+fd31fe725ca84437673152e953d77fbed671f800cb8fb8a4addc027926254931  BoxNext-3.2.104-Setup-x64.exe
+385e4299c57b9439333003f432f3ddd8fb5851525c1bfd5de8b559ac298cd96a  BoxNext-3.2.104-Portable-x64.zip
+e10a481a50ed9f85b6f40adf65586191066a58a4e33b3f95b6fc5df79d0a3e63  BoxNext-3.2.104-ThirdParty-Sources.zip
+50cfd182d3334c607a7aeb5fca94fc6459f6b9bd958adca8945ac60ad7b7d557  BoxNext-3.2.104-Shotcraft-Extended-84s.mp4
